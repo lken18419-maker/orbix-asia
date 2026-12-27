@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="robots" content="noindex" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <title>AETHER — Creative Technology Studio</title>
+    <meta name="description" content="AETHER is a creative technology studio crafting immersive 3D web experiences, spatial brands and interactive installations." />
+    <link rel="icon" type="image/svg+xml" href="/demos/aether/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;800;900&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/demos/aether/assets/index-DzvC57yW.js"></script>
+    <link rel="modulepreload" crossorigin href="/demos/aether/assets/motion-B1NgvgoB.js">
+    <link rel="modulepreload" crossorigin href="/demos/aether/assets/three-BHIu2CGr.js">
+    <link rel="modulepreload" crossorigin href="/demos/aether/assets/r3f-DwZtLaM8.js">
+    <link rel="stylesheet" crossorigin href="/demos/aether/assets/index-Dtie9lAD.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  
+<style>
+  #orbix-sample{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:2147483000;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 24px);padding:6px 6px 6px 14px;border-radius:999px;background:rgba(10,8,16,.88);border:1px solid rgba(196,163,255,.28);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font:500 12px/1.2 Inter,system-ui,sans-serif;color:#f5f3fa;box-shadow:0 12px 40px -12px rgba(121,41,242,.8);cursor:auto}
+  #orbix-sample *{cursor:pointer}
+  #orbix-sample a{color:inherit;text-decoration:none;white-space:nowrap}
+  #orbix-sample .o-back{color:#c4a3ff}
+  #orbix-sample .o-note{color:#a5a0b0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  #orbix-sample .o-cta{padding:8px 14px;border-radius:999px;background:#7929f2;color:#fff;font-weight:600}
+  #orbix-sample .o-cta:hover{background:#a855f7}
+  @media (max-width:560px){#orbix-sample .o-note{display:none}}
+</style>
+<div id="orbix-sample" role="note">
+  <a class="o-back" href="/#templates">← <span data-vi="Kho mẫu ORBIX" data-en="ORBIX gallery">Kho mẫu ORBIX</span></a>
+  <span class="o-note" data-vi="Website mẫu · thương hiệu & nội dung giả định" data-en="Sample website · fictional brand & content">Website mẫu · thương hiệu &amp; nội dung giả định</span>
+  <a class="o-cta" href="/#contact" data-vi="Làm website như này" data-en="Build one like this">Làm website như này</a>
+</div>
+<script>
+  (function () {
+    var l = new URLSearchParams(location.search).get('lang')
+    try { l = l || localStorage.getItem('orbix-lang') } catch (e) {}
+    l = l || ((navigator.language || '').toLowerCase().indexOf('vi') === 0 ? 'vi' : 'en')
+    if (l !== 'en') return
+    document.querySelectorAll('#orbix-sample [data-en]').forEach(function (n) { n.textContent = n.getAttribute('data-en') })
+  })()
+</script>
+    <script data-goatcounter="https://orbix.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
